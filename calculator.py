@@ -1,3 +1,4 @@
+"""Simple calc module for CI demo."""
 def add(a, b):
     return a + b
 
